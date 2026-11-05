@@ -3,510 +3,431 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dylan Lankford — Student &amp; Full-Stack Developer</title>
-<meta name="description" content="Dylan Lankford — student, full-stack developer, and entrepreneur building apps, AI tools, and real businesses across TypeScript, Python, Rust, and React." />
+<title>Dylan Lankford</title>
+<meta name="description" content="Dylan Lankford is a high school senior in Washington who builds software that works inside real programs like FL Studio, Blender and DaVinci Resolve." />
 <meta name="author" content="Dylan Lankford" />
-<meta property="og:title" content="Dylan Lankford — Student &amp; Full-Stack Developer" />
-<meta property="og:description" content="I build full-stack apps, AI tools, and real businesses. 17+ shipped projects across TypeScript, Python, Rust, and React." />
-<meta property="og:image" content="og-image.png" />
+<meta property="og:title" content="Dylan Lankford" />
+<meta property="og:description" content="High school senior building software that works inside real programs like FL Studio, Blender and DaVinci Resolve." />
+<meta property="og:image" content="https://dylmlank.github.io/portfolio/og-image.png" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='0.5' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23f472b6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%2307070c'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='58' font-weight='bold' fill='url(%23g)' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2310251E'/%3E%3Crect x='18' y='62' width='26' height='14' rx='3' fill='%23F4B41A'/%3E%3Crect x='44' y='42' width='18' height='14' rx='3' fill='%23F4B41A'/%3E%3Crect x='62' y='24' width='22' height='14' rx='3' fill='%23F4B41A'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&display=swap" rel="stylesheet" />
 <style>
   :root {
-    --bg: #07070c;
-    --surface: rgba(255, 255, 255, 0.03);
-    --surface-2: rgba(255, 255, 255, 0.05);
-    --border: rgba(255, 255, 255, 0.08);
-    --border-hi: rgba(255, 255, 255, 0.18);
-    --text: #f2f3f8;
-    --muted: #9aa0b4;
-    --faint: #676d82;
-    --violet: #8b5cf6;
-    --cyan: #22d3ee;
-    --pink: #f472b6;
-    --lime: #a3e635;
-    --amber: #fbbf24;
-    --grad: linear-gradient(115deg, #8b5cf6 0%, #22d3ee 50%, #f472b6 100%);
-    --font-display: "Space Grotesk", system-ui, sans-serif;
-    --font-body: "Inter", system-ui, sans-serif;
-    --font-mono: "JetBrains Mono", ui-monospace, monospace;
-    --maxw: 1180px;
+    --paper: #edf0ea;
+    --ink: #16211d;
+    --muted: #4f5d56;
+    --rule: #c6cec5;
+    --roll: #10251e;
+    --roll-line: #1f3b31;
+    --note: #f4b41a;
+    --hum: #f5f7f2;
+    --link: #1c3fc4;
+    --built: #1f6f4a;
+    --progress: #8f5a00;
+    --paused: #66706a;
+    --display: "Bricolage Grotesque", "Arial Narrow", sans-serif;
+    --body: "Atkinson Hyperlegible Next", "Segoe UI", sans-serif;
+    --gutter: clamp(16px, 4vw, 56px);
+    --maxw: 1240px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; text-decoration: none; }
-  img { max-width: 100%; display: block; }
-  ::selection { background: rgba(139, 92, 246, 0.4); }
-  ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: var(--bg); }
-  ::-webkit-scrollbar-thumb { background: #23253a; border-radius: 6px; }
-  ::-webkit-scrollbar-thumb:hover { background: #33364f; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); overflow-x: hidden; }
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  img { display: block; max-width: 100%; height: auto; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); }
 
-  /* Ambient background */
-  .aurora { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
-  .blob { position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.5; animation: drift 22s ease-in-out infinite alternate; }
-  .blob.b1 { width: 46vw; height: 46vw; background: #6d28d9; top: -12vw; left: -8vw; }
-  .blob.b2 { width: 40vw; height: 40vw; background: #0e7490; top: 10vw; right: -10vw; animation-delay: -6s; }
-  .blob.b3 { width: 38vw; height: 38vw; background: #be185d; bottom: -14vw; left: 25vw; animation-delay: -12s; opacity: 0.35; }
-  @keyframes drift { 0% { transform: translate(0,0) scale(1); } 100% { transform: translate(6vw,5vw) scale(1.15); } }
-  .grid-overlay { position: fixed; inset: 0; z-index: -1; pointer-events: none;
-    background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-    background-size: 54px 54px;
-    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
-    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%); }
-  .noise { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.035;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-
-  /* Nav */
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between;
-    padding: 16px clamp(18px, 5vw, 48px); transition: background .3s, backdrop-filter .3s, border-color .3s; border-bottom: 1px solid transparent; }
-  nav.scrolled { background: rgba(7,7,12,0.72); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
-  .logo { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
-  .logo .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--grad); box-shadow: 0 0 18px rgba(139,92,246,0.8); animation: pulse 2.4s ease-in-out infinite; }
-  @keyframes pulse { 50% { transform: scale(1.35); opacity: .7; } }
-  .nav-links { display: flex; gap: 4px; align-items: center; }
-  .nav-links a { font-size: 0.9rem; color: var(--muted); padding: 8px 13px; border-radius: 8px; transition: color .2s, background .2s; }
-  .nav-links a:hover { color: var(--text); background: var(--surface-2); }
-  .nav-cta { background: var(--text) !important; color: #07070c !important; font-weight: 600; }
-  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(255,255,255,0.15); }
-  .menu-btn { display: none; background: none; border: 0; color: var(--text); font-size: 1.5rem; cursor: pointer; }
-
-  section { padding: clamp(64px, 9vw, 130px) clamp(18px, 5vw, 48px); position: relative; }
-  .wrap { max-width: var(--maxw); margin: 0 auto; }
-  .eyebrow { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--cyan); margin-bottom: 14px; display: inline-flex; align-items: center; gap: 10px; }
-  .eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--cyan); opacity: .7; }
-  h2.section-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.9rem, 4.2vw, 3.1rem); letter-spacing: -0.03em; line-height: 1.05; }
-  .section-title .accent { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .section-lead { color: var(--muted); max-width: 640px; margin-top: 16px; font-size: 1.05rem; }
+  nav { display: flex; justify-content: flex-end; gap: 22px; padding: 20px var(--gutter) 0; max-width: var(--maxw); margin: 0 auto; }
+  nav a { color: var(--ink); text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
 
   /* Hero */
-  .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 120px; position: relative; }
-  .hero-badge { display: inline-flex; align-items: center; gap: 9px; align-self: flex-start; padding: 7px 15px; border-radius: 999px; border: 1px solid var(--border-hi); background: var(--surface); font-size: 0.82rem; color: var(--muted); margin-bottom: 30px; backdrop-filter: blur(6px); }
-  .hero-badge .live { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 10px var(--lime); animation: pulse 1.8s infinite; }
-  .hero h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.7rem, 8.5vw, 6rem); line-height: 0.98; letter-spacing: -0.04em; margin-bottom: 26px; }
-  .hero h1 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; background-size: 200% auto; animation: shine 6s linear infinite; }
-  @keyframes shine { to { background-position: 200% center; } }
-  .hero p.tag { font-size: clamp(1.05rem, 2.4vw, 1.4rem); color: var(--muted); max-width: 680px; margin-bottom: 40px; }
-  .hero p.tag b { color: var(--text); font-weight: 600; }
-  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
-  .btn { display: inline-flex; align-items: center; gap: 9px; padding: 14px 26px; border-radius: 12px; font-weight: 600; font-size: 0.98rem; cursor: pointer; border: 1px solid transparent; transition: transform .2s, box-shadow .2s, background .2s; }
-  .btn-primary { background: var(--grad); color: #fff; background-size: 160% auto; }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(139,92,246,0.4); background-position: right center; }
-  .btn-ghost { background: var(--surface); border-color: var(--border-hi); color: var(--text); }
-  .btn-ghost:hover { transform: translateY(-2px); background: var(--surface-2); }
-  .hero-stats { display: flex; gap: clamp(22px, 5vw, 60px); margin-top: 70px; flex-wrap: wrap; }
-  .hstat .num { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .hstat .lbl { color: var(--faint); font-size: 0.82rem; margin-top: 6px; }
-  .scroll-hint { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); color: var(--faint); font-size: 0.75rem; font-family: var(--font-mono); letter-spacing: 0.14em; display: flex; flex-direction: column; align-items: center; gap: 8px; animation: bob 2.2s ease-in-out infinite; }
-  @keyframes bob { 50% { transform: translate(-50%, 8px); } }
+  .name { font: 800 clamp(3.4rem, 13.6vw, 12rem)/0.86 var(--display); font-variation-settings: "wdth" 78, "opsz" 96; letter-spacing: -0.02em; margin: clamp(24px, 4vw, 48px) 0 clamp(20px, 3vw, 36px); margin-left: -0.03em; }
+  .intro { display: flex; flex-wrap: wrap; gap: 20px 48px; justify-content: space-between; align-items: flex-end; margin-bottom: clamp(28px, 4vw, 48px); }
+  .intro p { max-width: 58ch; font-size: clamp(1.1rem, 1.7vw, 1.32rem); line-height: 1.5; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 4px; font-weight: 700; text-decoration: none; border: 2px solid var(--ink); color: var(--ink); }
+  .btn:hover { background: var(--ink); color: var(--paper); }
+  .btn.solid { background: var(--ink); color: var(--paper); }
+  .btn.solid:hover { background: var(--link); border-color: var(--link); }
 
-  /* Featured */
-  .featured-grid { display: grid; gap: 22px; margin-top: 54px; }
-  .feature-card { position: relative; border: 1px solid var(--border); border-radius: 22px; overflow: hidden; background: linear-gradient(160deg, var(--surface-2), rgba(255,255,255,0.01)); padding: clamp(26px, 3.5vw, 44px); display: grid; grid-template-columns: 1.05fr 1.1fr; gap: 40px; align-items: center; transition: transform .35s cubic-bezier(.2,.7,.2,1), border-color .35s; }
-  .feature-card:hover { transform: translateY(-4px); border-color: var(--border-hi); }
-  .feature-card::before { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .4s; background: radial-gradient(600px circle at var(--mx,50%) var(--my,0%), rgba(139,92,246,0.14), transparent 45%); pointer-events: none; }
-  .feature-card:hover::before { opacity: 1; }
-  .feature-card:nth-child(even) { grid-template-columns: 1.1fr 1.05fr; }
-  .feature-card:nth-child(even) .fc-visual { order: -1; }
-  .fc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
-  .fc-tag { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
-  .fc-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.03em; margin-bottom: 14px; }
-  .fc-desc { color: var(--muted); font-size: 1rem; margin-bottom: 20px; }
-  .fc-highlights { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-bottom: 22px; }
-  .fc-highlights li { display: flex; gap: 11px; align-items: flex-start; font-size: 0.92rem; color: #c3c7d6; }
-  .fc-highlights li svg { flex: none; margin-top: 3px; color: var(--lime); }
-  .fc-stack { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { font-family: var(--font-mono); font-size: 0.74rem; padding: 5px 11px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); }
-  .fc-visual { border-radius: 16px; border: 1px solid var(--border); position: relative; overflow: hidden; background: #06060b; box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
-  .win-bar { height: 30px; background: rgba(255,255,255,0.04); border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 7px; padding: 0 12px; }
-  .win-bar i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
-  .win-bar .r { background: #ff5f57; } .win-bar .y { background: #febc2e; } .win-bar .g { background: #28c840; }
-  .fc-shot { aspect-ratio: 16/10; overflow: hidden; }
-  .fc-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
-  /* Phone mock (Disconnect) */
-  .phone { aspect-ratio: 16/10; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, rgba(139,92,246,0.14), transparent 60%); padding: 22px; }
-  .phone-inner { width: 150px; height: 300px; border-radius: 26px; border: 1px solid var(--border-hi); background: #0a0b12; padding: 14px 12px; position: relative; box-shadow: 0 20px 50px rgba(0,0,0,.5); }
-  .phone-inner::before { content: ""; position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 46px; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.15); }
-  .phone-inner h5 { font-family: var(--font-display); font-size: .85rem; margin: 18px 0 4px; }
-  .phone-inner .sub { font-size: .6rem; color: var(--faint); margin-bottom: 14px; }
-  .phone-row { display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); margin-bottom: 8px; font-size: .62rem; color: var(--muted); }
-  .phone-row .ic { width: 20px; height: 20px; border-radius: 6px; background: var(--grad); flex: none; }
-  .phone-timer { font-family: var(--font-display); font-size: 1.4rem; text-align: center; margin-top: 10px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  /* Piano roll */
+  .roll { background: var(--roll); color: var(--hum); }
+  .roll svg { display: block; width: 100%; height: clamp(220px, 30vw, 400px); }
+  .gridline { stroke: var(--roll-line); stroke-width: 1; }
+  .beatline { stroke: var(--roll-line); stroke-width: 1; opacity: .55; }
+  .blackkey { fill: #0c1e18; }
+  .notebar { fill: var(--note); transform-box: fill-box; transform-origin: left center; }
+  .humline { fill: none; stroke: var(--hum); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+  .playhead { stroke: var(--hum); stroke-width: 2; vector-effect: non-scaling-stroke; opacity: 0; }
+  .roll-foot { display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; padding-block: 16px 18px; }
+  .roll-foot p { max-width: 70ch; font-size: .95rem; color: #cdd6cf; }
+  .play { font: 700 1rem var(--body); padding: 10px 18px; border-radius: 4px; border: 2px solid var(--note); background: var(--note); color: var(--roll); cursor: pointer; white-space: nowrap; }
+  .play:hover { background: var(--hum); border-color: var(--hum); }
+  .play:focus-visible { outline-color: var(--hum); }
+  @media (prefers-reduced-motion: no-preference) {
+    .roll.draw .humline { clip-path: inset(-20% 100% -20% -2%); animation: drawline 2.6s linear .25s forwards; }
+    .roll.draw .notebar { transform: scaleX(0); animation: growbar .32s ease-out forwards; animation-delay: var(--at); }
+    @keyframes drawline { to { clip-path: inset(-20% -2% -20% -2%); } }
+    @keyframes growbar { to { transform: scaleX(1); } }
+  }
 
-  /* status pill */
-  .status { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; }
-  .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-  .status.live { color: var(--lime); background: rgba(163,230,53,0.08); border: 1px solid rgba(163,230,53,0.25); }
-  .status.complete { color: var(--cyan); background: rgba(34,211,238,0.08); border: 1px solid rgba(34,211,238,0.25); }
-  .status.dev { color: var(--amber); background: rgba(251,191,36,0.08); border: 1px solid rgba(251,191,36,0.25); }
+  /* Project stories */
+  section { padding-block: clamp(56px, 8vw, 104px); }
+  h2 { font: 800 clamp(2.2rem, 5.4vw, 4.2rem)/1 var(--display); font-variation-settings: "wdth" 82, "opsz" 96; letter-spacing: -0.015em; }
+  .lead { max-width: 62ch; margin-top: 16px; font-size: 1.15rem; color: var(--muted); }
+  .story { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 20px clamp(24px, 4vw, 64px); padding-block: clamp(36px, 5vw, 64px); border-top: 2px solid var(--ink); }
+  .story:first-of-type { margin-top: clamp(32px, 4vw, 52px); }
+  h3 { font: 700 clamp(1.7rem, 3vw, 2.5rem)/1.05 var(--display); font-variation-settings: "wdth" 88, "opsz" 60; letter-spacing: -0.01em; }
+  .status { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; font-size: .95rem; white-space: nowrap; }
+  .status::before { content: ""; width: 11px; height: 11px; background: currentColor; border-radius: 2px; flex: none; }
+  .status.built { color: var(--built); }
+  .status.progress { color: var(--progress); }
+  .status.paused { color: var(--paused); }
+  .story-head .status { margin-top: 12px; }
+  .story-head .code { margin-top: 6px; font-size: .95rem; color: var(--muted); }
+  .story-body > * + * { margin-top: 16px; }
+  .story-body p, .story-body ul { max-width: 68ch; }
+  .story-body ul { padding-left: 1.15em; }
+  .story-body li + li { margin-top: 6px; }
+  figure img { border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
+  figcaption { margin-top: 10px; font-size: .95rem; color: var(--muted); max-width: 68ch; }
 
-  /* Filters + grid */
-  .filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 38px 0 30px; }
-  .filter { font-family: var(--font-body); font-size: 0.85rem; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer; transition: all .2s; }
-  .filter:hover { color: var(--text); border-color: var(--border-hi); }
-  .filter.active { background: var(--text); color: #07070c; border-color: var(--text); font-weight: 600; }
-  .proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
-  .card { position: relative; border: 1px solid var(--border); border-radius: 18px; padding: 24px; background: var(--surface); overflow: hidden; transition: transform .3s cubic-bezier(.2,.7,.2,1), background .3s; }
-  .card::after { content: ""; position: absolute; inset: 0; border-radius: 18px; padding: 1px; background: var(--grad); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; transition: opacity .3s; }
-  .card:hover { transform: translateY(-6px); background: var(--surface-2); }
-  .card:hover::after { opacity: 1; }
-  .card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
-  .card-icon { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--border); font-size: 1.4rem; }
-  .card-cat { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); }
-  .card h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.22rem; letter-spacing: -0.02em; margin: 6px 0 8px; }
-  .card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
-  .card .stack { display: flex; flex-wrap: wrap; gap: 6px; }
-  .card .stack .chip { font-size: 0.68rem; padding: 4px 9px; }
-  .card.hidden { display: none; }
-  .badge-star { position: absolute; top: 16px; right: 16px; font-size: 0.64rem; font-family: var(--font-mono); color: var(--amber); border: 1px solid rgba(251,191,36,0.3); background: rgba(251,191,36,0.08); padding: 3px 8px; border-radius: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  th { text-align: left; font-weight: 700; padding: 8px 16px 8px 0; border-bottom: 2px solid var(--ink); vertical-align: bottom; }
+  td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th:last-child, td:last-child { padding-right: 0; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td b { font-weight: 700; white-space: nowrap; }
+  .built-with { color: var(--muted); }
 
-  /* Experience timeline */
-  .timeline { margin-top: 46px; position: relative; padding-left: 26px; }
-  .timeline::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--violet), var(--cyan), transparent); }
-  .tl-item { position: relative; padding-bottom: 34px; }
-  .tl-item::before { content: ""; position: absolute; left: -26px; top: 4px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--violet); box-shadow: 0 0 12px rgba(139,92,246,0.6); }
-  .tl-when { font-family: var(--font-mono); font-size: 0.72rem; color: var(--cyan); letter-spacing: 0.06em; }
-  .tl-role { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; margin: 5px 0 3px; }
-  .tl-role span { color: var(--faint); font-weight: 400; font-size: 0.9rem; }
-  .tl-item p { color: var(--muted); font-size: 0.92rem; max-width: 640px; }
+  .story-body .steps { list-style: none; counter-reset: step; padding: 0; max-width: 68ch; }
+  .steps li { counter-increment: step; position: relative; padding: 0 0 18px 52px; margin: 0; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 4px; background: var(--roll); color: var(--note); font: 800 1.05rem var(--display); }
+  .steps li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 36px; bottom: 2px; width: 2px; background: var(--rule); }
+  .steps li:last-child { padding-bottom: 0; }
 
-  /* About + skills */
-  .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 50px; align-items: start; }
-  .about-text p { color: var(--muted); font-size: 1.05rem; margin-bottom: 18px; }
-  .about-text p b { color: var(--text); }
-  .skills { display: flex; flex-direction: column; gap: 20px; }
-  .skill-group h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); margin-bottom: 12px; }
-  .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
-  .edu-card { border: 1px solid var(--border); border-radius: 16px; padding: 26px; background: var(--surface); }
-  .edu-card .ic { font-size: 1.6rem; margin-bottom: 12px; }
-  .edu-card h4 { font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 6px; }
-  .edu-card .meta { font-family: var(--font-mono); font-size: 0.72rem; color: var(--cyan); margin-bottom: 10px; letter-spacing: 0.04em; }
-  .edu-card p { color: var(--muted); font-size: 0.9rem; }
-  .edu-card .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .sites { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .sites figure > a { display: block; }
 
-  /* CTA / footer */
-  .cta-box { text-align: center; border: 1px solid var(--border); border-radius: 26px; padding: clamp(40px, 6vw, 72px); position: relative; overflow: hidden; background: linear-gradient(160deg, rgba(139,92,246,0.08), rgba(34,211,238,0.04)); }
-  .cta-box h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 4.5vw, 3rem); letter-spacing: -0.03em; margin-bottom: 16px; }
-  .cta-box p { color: var(--muted); max-width: 520px; margin: 0 auto 30px; font-size: 1.05rem; }
-  .contact-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-  footer { padding: 40px clamp(18px, 5vw, 48px); border-top: 1px solid var(--border); }
-  .foot-inner { max-width: var(--maxw); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--faint); font-size: 0.85rem; }
-  .foot-inner a { color: var(--muted); } .foot-inner a:hover { color: var(--text); }
+  .about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px clamp(32px, 6vw, 88px); margin-top: 28px; }
+  .about p { max-width: 62ch; }
+  .about p + p { margin-top: 16px; }
+  dl div + div { margin-top: 14px; }
+  dt { font-weight: 700; }
+  dd { color: var(--muted); }
 
-  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
-  .reveal.in { opacity: 1; transform: none; }
+  #contact { background: var(--roll); color: var(--hum); padding-block: clamp(48px, 7vw, 88px); }
+  #contact h2 { max-width: 16ch; }
+  #contact p { margin-top: 14px; max-width: 54ch; color: #cdd6cf; }
+  #contact .actions { margin-top: 26px; }
+  #contact .btn { border-color: var(--note); background: var(--note); color: var(--roll); }
+  #contact .btn:hover { background: var(--hum); border-color: var(--hum); }
+  #contact :focus-visible { outline-color: var(--hum); }
+  footer { background: var(--roll); color: #a9b6ae; font-size: .9rem; padding-bottom: 28px; }
 
-  @media (max-width: 860px) {
-    .nav-links { display: none; }
-    .menu-btn { display: block; }
-    .feature-card, .feature-card:nth-child(even) { grid-template-columns: 1fr; gap: 24px; }
-    .feature-card:nth-child(even) .fc-visual { order: 0; }
-    .about-grid { grid-template-columns: 1fr; gap: 34px; }
-    .edu-grid { grid-template-columns: 1fr; }
+  @media (max-width: 820px) {
+    .story, .about { grid-template-columns: minmax(0, 1fr); }
+    .projects thead { display: none; }
+    .projects, .projects tbody, .projects tr, .projects td { display: block; width: 100%; }
+    .projects tr { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+    .projects td { border: 0; padding: 0; }
+    .projects td + td { margin-top: 4px; }
+    .kits th, .kits td { padding-right: 10px; font-size: .95rem; }
+  }
+  @media (max-width: 560px) {
+    .sites { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
 </head>
 <body>
 
-<div class="aurora"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
-<div class="grid-overlay"></div>
-<div class="noise"></div>
-
-<nav id="nav">
-  <a href="#top" class="logo"><span class="dot"></span> Dylan&nbsp;Lankford</a>
-  <div class="nav-links">
-    <a href="#featured">Featured</a>
-    <a href="#work">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#about">About</a>
-    <a href="#contact" class="nav-cta">Get in touch</a>
-  </div>
-  <button class="menu-btn" onclick="document.querySelector('.nav-links').style.display = document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">☰</button>
+<nav aria-label="Page sections">
+  <a href="#work">Work</a>
+  <a href="#more">More projects</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
 </nav>
 
-<!-- HERO -->
-<section class="hero" id="top">
+<header>
   <div class="wrap">
-    <div class="hero-badge"><span class="live"></span> Student · Full-Stack Developer &amp; Entrepreneur · WA</div>
-    <h1>Hi, I'm Dylan.<br />I build <span class="grad">things that ship.</span></h1>
-    <p class="tag">A high-school junior who builds <b>full-stack apps, AI-powered tools, and real businesses</b> across JavaScript, TypeScript, Python, and Rust — from React Native mobile apps to native desktop tools to quantitative analysis engines.</p>
-    <div class="hero-actions">
-      <a href="#featured" class="btn btn-primary">View my work
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a href="#contact" class="btn btn-ghost">Get in touch</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hstat reveal"><div class="num">17+</div><div class="lbl">Projects shipped</div></div>
-      <div class="hstat reveal"><div class="num">5</div><div class="lbl">Languages</div></div>
-      <div class="hstat reveal"><div class="num">3.8</div><div class="lbl">GPA</div></div>
-      <div class="hstat reveal"><div class="num">'27</div><div class="lbl">Class of</div></div>
+    <h1 class="name">Dylan Lankford</h1>
+    <div class="intro">
+      <p>I'm a high school senior in Washington who builds software that works inside real programs, including FL Studio, Blender, DaVinci Resolve and OpenFOAM. I'm looking for a job where I can keep learning fast and build things people use.</p>
+      <div class="actions">
+        <a class="btn solid" href="#work">See my work</a>
+        <a class="btn" href="https://www.linkedin.com/in/dylan-lankford-411398332/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
   </div>
-  <div class="scroll-hint">SCROLL<span>↓</span></div>
-</section>
-
-<!-- FEATURED -->
-<section id="featured">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Featured work</span>
-      <h2 class="section-title">The projects I'm <span class="accent">most proud of</span></h2>
-      <p class="section-lead">Three deep builds — an autonomous AI agent, a quantitative trading system, and a full-stack mobile app. Each solves a real problem and is architected end-to-end.</p>
-    </div>
-
-    <div class="featured-grid">
-
-      <!-- Nebula -->
-      <article class="feature-card reveal">
-        <div class="fc-content">
-          <div class="fc-head"><span class="fc-tag">Autonomous AI Agent</span><span class="status complete">Complete</span></div>
-          <h3 class="fc-title">🌌 Nebula</h3>
-          <p class="fc-desc">An autonomous AI agent with <b>30+ Rust-native tools</b>, Obsidian-vault integration for persistent memory, a voice engine, and a system observer for context-aware responses — it can even write and register new tools for itself at runtime.</p>
-          <ul class="fc-highlights">
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> 30+ tools: file I/O, web search, git, clipboard, shell, process control</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Obsidian-vault "brain" — indexes notes, recalls context, saves learnings</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Streaming TTS voice engine with natural conversation flow</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Dynamic tool creation — the AI writes new tools while running</li>
-          </ul>
-          <div class="fc-stack"><span class="chip">Tauri 2</span><span class="chip">Rust</span><span class="chip">Bun</span><span class="chip">TypeScript</span><span class="chip">Obsidian</span></div>
-        </div>
-        <div class="fc-visual"><div class="win-bar"><i class="r"></i><i class="y"></i><i class="g"></i></div><div class="fc-shot"><img src="img/nebula-1.png" alt="Nebula AI agent interface" loading="lazy" /></div></div>
-      </article>
-
-      <!-- Pulse -->
-      <article class="feature-card reveal">
-        <div class="fc-content">
-          <div class="fc-head"><span class="fc-tag">Quant Engine + AI Trader</span><span class="status live">Live</span></div>
-          <h3 class="fc-title">📈 Pulse + Smart Trader</h3>
-          <p class="fc-desc">A quantitative analysis engine paired with an autonomous AI trader. <b>Pulse</b> scores equities across 30+ indicators; <b>Smart Trader</b> executes with a 6-agent council deliberation and a continuous-learning loop.</p>
-          <ul class="fc-highlights">
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> 30+ indicators, 5-layer scoring, sector heatmap, screener &amp; portfolio tracking</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> 6 AI agents with weighted voting, market-regime detection &amp; correlation learning</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> 94.8% win rate across 115 trades · 8.6× profit factor (backtested)</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Skimmer Mode scans 50+ tickers in parallel for signal convergence</li>
-          </ul>
-          <div class="fc-stack"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Alpaca API</span><span class="chip">pandas</span><span class="chip">WebSocket</span><span class="chip">yfinance</span></div>
-        </div>
-        <div class="fc-visual"><div class="win-bar"><i class="r"></i><i class="y"></i><i class="g"></i></div><div class="fc-shot"><img src="img/pulse-1.png" alt="Pulse stock analysis dashboard" loading="lazy" /></div></div>
-      </article>
-
-      <!-- Disconnect -->
-      <article class="feature-card reveal">
-        <div class="fc-content">
-          <div class="fc-head"><span class="fc-tag">Full-Stack Mobile App</span><span class="status dev">In Dev</span></div>
-          <h3 class="fc-title">📵 Disconnect</h3>
-          <p class="fc-desc">A full-stack mobile app designed to combat screen addiction — built to be used <b>as little as possible</b>. No feeds, no infinite scroll, no engagement tricks. The best session is under two minutes.</p>
-          <ul class="fc-highlights">
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Real-time group chat via WebSockets for coordinating offline meetups</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> PostGIS geospatial beacons for location-based event discovery</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> 10 research-backed wellness habits grounded in peer-reviewed science</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Anti-engagement design — success is measured by <em>less</em> usage</li>
-          </ul>
-          <div class="fc-stack"><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Node.js</span><span class="chip">PostgreSQL</span><span class="chip">PostGIS</span><span class="chip">WebSockets</span></div>
-        </div>
-        <div class="fc-visual"><div class="win-bar"><i class="r"></i><i class="y"></i><i class="g"></i></div>
-          <div class="phone">
-            <div class="phone-inner">
-              <h5>Disconnect</h5>
-              <div class="sub">Touch grass, not glass.</div>
-              <div class="phone-row"><span class="ic"></span> Meetup · Riverside Park</div>
-              <div class="phone-row"><span class="ic"></span> Habit · 10-min walk</div>
-              <div class="phone-row"><span class="ic"></span> 3 friends nearby</div>
-              <div class="phone-timer">01:48</div>
-              <div class="sub" style="text-align:center;margin-top:6px">time on app today</div>
-            </div>
-          </div>
-        </div>
-      </article>
-
+  <div class="roll draw" id="roll">
+    <svg id="rollsvg" viewBox="0 0 1200 400" preserveAspectRatio="none" role="img" aria-label="A piano roll. A wavering hummed pitch line runs across it, and clean rectangular notes appear underneath as the line passes."></svg>
+    <div class="wrap roll-foot">
+      <p>A wobbly hum in, clean notes out. This is a drawing of what Hum to Track is being built to do, using a melody from its test set. The engine itself isn't built yet.</p>
+      <button class="play" id="play" type="button" aria-pressed="false">Play the notes</button>
     </div>
   </div>
-</section>
+</header>
 
-<!-- ALL WORK -->
+<main>
 <section id="work">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">The full catalog</span>
-      <h2 class="section-title">Everything else <span class="accent">I've built</span></h2>
-      <p class="section-lead">Desktop tools, AI agents, web apps, and client work. Every one solves a real problem. Filter by category.</p>
-    </div>
-    <div class="filters reveal" id="filters">
-      <button class="filter active" data-f="all">All</button>
-      <button class="filter" data-f="ai">AI &amp; Agents</button>
-      <button class="filter" data-f="desktop">Desktop</button>
-      <button class="filter" data-f="web">Web</button>
-    </div>
-    <div class="proj-grid" id="grid"></div>
+    <h2>My work</h2>
+    <p class="lead">Each status below matches the project's actual state as of November 2026. Where a project's code is public, there's a link so you can read it.</p>
+
+    <article class="story">
+      <div class="story-head">
+        <h3>Hum to Track</h3>
+        <div class="status progress">In progress</div>
+        <p class="code"><a href="https://github.com/dylmlank/hum-to-track/tree/hum-back-test-set" target="_blank" rel="noopener">Read the code on GitHub</a></p>
+      </div>
+      <div class="story-body">
+        <p>Hum a melody and get a multi-part beat in FL Studio, with a measured score for how accurate the notes are. That score is the point: plenty of tools turn a voice into notes, but few show how often they get it right.</p>
+        <ul>
+          <li>Built the tools for the first of seven milestones: a recorder, a scoring system and 44 passing automated tests, run on generated audio so far.</li>
+          <li>Designed a 30-clip test set. For 24 clips, I hum back a melody the program plays, so the correct notes are already known.</li>
+          <li>Every third clip stays hidden until the engine is done, so the final score can't be tuned to the test.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="story-head">
+        <h3>Seashell</h3>
+        <div class="status built">Built</div>
+        <p class="code"><a href="https://github.com/dylmlank/seashell" target="_blank" rel="noopener">Read the code on GitHub</a></p>
+      </div>
+      <div class="story-body">
+        <p>A Windows desktop app for Claude Code, Anthropic's AI coding agent. It runs real coding sessions in your own project folders and lets you review changes before they happen.</p>
+        <ul>
+          <li>Run several sessions side by side, approve edits from a visual comparison, and restore a project to any earlier checkpoint.</li>
+          <li>Built with Rust, Bun and React. I moved the whole app from Electron to Tauri partway through.</li>
+        </ul>
+        <figure>
+          <img src="img/seashell.png" alt="Seashell's main window, with a project list on the left and a chat box in the center." width="1280" height="840" loading="lazy" />
+        </figure>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="story-head">
+        <h3>Creative and engineering kits</h3>
+        <div class="status built">Built</div>
+      </div>
+      <div class="story-body">
+        <p>Seven connectors that let Claude do real work inside other programs instead of only talking about them. Each tool is one specific action, such as writing notes into FL Studio or running an airflow simulation.</p>
+        <table class="kits">
+          <thead><tr><th>Kit</th><th>What it works with</th><th class="num">Tools</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/dylmlank/studiokit" target="_blank" rel="noopener"><b>StudioKit</b></a></td><td>FL Studio: writing songs, mixing, reading levels</td><td class="num">56</td></tr>
+            <tr><td><b>MechKit</b></td><td>Simulating and designing rockets, cars and machine parts</td><td class="num">41</td></tr>
+            <tr><td><a href="https://github.com/dylmlank/simkit" target="_blank" rel="noopener"><b>SimKit</b></a></td><td>Fusion 360, FreeCAD, OpenRocket and OpenFOAM</td><td class="num">39</td></tr>
+            <tr><td><a href="https://github.com/dylmlank/resolvekit" target="_blank" rel="noopener"><b>ResolveKit</b></a></td><td>DaVinci Resolve: editing, cutting to music, color, graphics</td><td class="num">34</td></tr>
+            <tr><td><a href="https://github.com/dylmlank/editkit" target="_blank" rel="noopener"><b>EditKit</b></a></td><td>Video files: clips, captions, music, color</td><td class="num">21</td></tr>
+            <tr><td><a href="https://github.com/dylmlank/renderkit" target="_blank" rel="noopener"><b>RenderKit</b></a></td><td>Blender: modeling, lighting, camera moves, rendering</td><td class="num">20</td></tr>
+            <tr><td><a href="https://github.com/dylmlank/stemkit" target="_blank" rel="noopener"><b>StemKit</b></a></td><td>Splitting a song into stems and MIDI for FL Studio</td><td class="num">15</td></tr>
+          </tbody>
+        </table>
+        <figure>
+          <img src="img/simkit-proof.png" alt="Three charts from SimKit: three simulated rocket flights reaching 50, 135 and 320 meters; a sphere's drag coefficient settling at 0.462; and an OpenFOAM simulation's error falling until it converges at 234 iterations." width="1986" height="592" loading="lazy" />
+          <figcaption>Real SimKit output. A sphere modeled in FreeCAD and run through OpenFOAM settles at a drag coefficient of 0.462, inside the textbook range of 0.4 to 0.5.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="story-head">
+        <h3>Pulse</h3>
+        <div class="status built">Built, practice money only</div>
+      </div>
+      <div class="story-body">
+        <p>A self-hosted stock trading bot that runs on its own during market hours. Every trade has to get through several independent checks, and each result changes how the next decision gets made. It uses a paper trading account, so no real money is involved.</p>
+        <ol class="steps">
+          <li><b>Read the market.</b> It checks the S&amp;P 500 to tell whether the market is rising, falling or flat, then scores each stock on 30 signals.</li>
+          <li><b>Vote in a council.</b> Specialist agents for momentum, risk, news, company fundamentals, taxes and past patterns each cast a vote. Agents with better track records count for more.</li>
+          <li><b>Run safety checks.</b> A validator can reject the trade if the price looks stretched, too much money is in one sector, or too few shares are trading.</li>
+          <li><b>Get a final AI review.</b> Only trades that survive the first three steps reach an AI model, which can veto them.</li>
+          <li><b>Place the trade with its exits set.</b> It sizes the trade to its risk and places the stop-loss and profit target with the broker, so they hold even if the bot goes offline.</li>
+          <li><b>Learn from the result.</b> Each closed trade is graded against what each agent voted, which updates its track record and feeds back into step 2.</li>
+        </ol>
+        <p>Hard limits sit above all of this: no borrowed money on any buy, a daily loss limit that stops trading, and a cooldown after a losing streak.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="story-head">
+        <h3>Websites for local businesses</h3>
+        <div class="status built">Online now</div>
+      </div>
+      <div class="story-body">
+        <p>Two complete websites I designed and built for detailing businesses near me, with services, pricing, photo galleries and ways to get in touch.</p>
+        <div class="sites">
+          <figure>
+            <a href="https://dylmlank.github.io/web-design-portfolio/work/vandm/index.html" target="_blank" rel="noopener"><img src="img/vandm.jpg" alt="V&amp;M Motor Care's home page, showing its logo over photos of detailed cars." width="800" height="500" loading="lazy" /></a>
+            <figcaption><a href="https://dylmlank.github.io/web-design-portfolio/work/vandm/index.html" target="_blank" rel="noopener">V&amp;M Motor Care</a>, Issaquah</figcaption>
+          </figure>
+          <figure>
+            <a href="https://dylmlank.github.io/web-design-portfolio/work/sammamish/index.html" target="_blank" rel="noopener"><img src="img/sammamish.jpg" alt="Sammamish Mobile Detailing's home page, showing its mountain and car logo." width="800" height="500" loading="lazy" /></a>
+            <figcaption><a href="https://dylmlank.github.io/web-design-portfolio/work/sammamish/index.html" target="_blank" rel="noopener">Sammamish Mobile Detailing</a>, Sammamish</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience">
+<section id="more" style="padding-top:0">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Experience</span>
-      <h2 class="section-title">What I've been <span class="accent">up to</span></h2>
-    </div>
-    <div class="timeline reveal">
-      <div class="tl-item"><div class="tl-when">2026 — Present</div><div class="tl-role">Founder &amp; Full-Stack Developer <span>· Disconnect</span></div><p>Building a React Native + Node.js app to combat screen addiction — full backend with PostGIS, WebSocket chat, push notifications, and anti-engagement design patterns.</p></div>
-      <div class="tl-item"><div class="tl-when">2026</div><div class="tl-role">Creator &amp; Developer <span>· Nebula</span></div><p>Built an autonomous AI agent with 30+ Rust-native tools, Obsidian-vault memory, a voice engine, and dynamic tool creation — the AI writes and registers new tools at runtime.</p></div>
-      <div class="tl-item"><div class="tl-when">2026</div><div class="tl-role">Creator &amp; Developer <span>· Pulse + Smart Trader</span></div><p>Built a quantitative stock-analysis engine (30+ indicators, 5-layer scoring) and paired it with an autonomous AI trader featuring a 6-agent council, regime detection, and profit protection.</p></div>
-      <div class="tl-item"><div class="tl-when">2026</div><div class="tl-role">Creator &amp; Developer <span>· Lens v2</span></div><p>Rewrote my AI assistant from Python to Tauri 2 + Rust + TypeScript — 30+ tools, persistent memory, voice I/O, screen capture, and smart multi-model routing with automatic fallback.</p></div>
-      <div class="tl-item"><div class="tl-when">Ongoing</div><div class="tl-role">Self-Taught Full-Stack Developer <span>· Independent</span></div><p>Mastered JavaScript, TypeScript, Python, Rust, and React by building and shipping 17+ real products. No bootcamps, no courses — just hands-on projects and production code.</p></div>
-    </div>
+    <h2>More projects</h2>
+    <table class="projects" style="margin-top:28px">
+      <thead><tr><th>Project</th><th>What it does</th><th>Built with</th><th>Status</th></tr></thead>
+      <tbody id="projects"></tbody>
+    </table>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
+<section id="about" style="padding-top:0">
   <div class="wrap">
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <span class="eyebrow">About</span>
-        <h2 class="section-title">Building things that <span class="accent">matter</span></h2>
-        <p style="margin-top:22px">I'm a <b>high-school junior</b> (Class of 2027, 3.8 GPA) in Washington who builds full-stack apps, AI-powered tools, and real businesses. I work across <b>JavaScript, TypeScript, Python, and Rust</b> — from React Native mobile apps to native desktop tools to quantitative analysis engines.</p>
-        <p>I've shipped <b>17+ projects</b>, and I'm planning to study engineering in college. Every project I take on solves a real problem — whether it's screen addiction, stock analysis, fitness tracking, or hands-free computer control.</p>
-        <p>Everything I build is <b>self-taught</b> through hands-on projects and production code — no bootcamps, no courses.</p>
+    <h2>About me</h2>
+    <div class="about">
+      <div>
+        <p>I'm in the Class of 2027 and take college classes at Bellevue College alongside high school. I plan to study engineering in college.</p>
+        <p>I taught myself to program by building things I wanted to use, for music, video, training and school. I use AI coding tools every day, and I check their work with tests and real runs.</p>
       </div>
-      <div class="skills reveal">
-        <div class="skill-group"><h4>Languages</h4><div class="skill-tags"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">Rust</span><span class="chip">HTML / CSS</span></div></div>
-        <div class="skill-group"><h4>Frontend &amp; Mobile</h4><div class="skill-tags"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Tailwind CSS</span><span class="chip">Vite</span><span class="chip">Zustand</span></div></div>
-        <div class="skill-group"><h4>Backend &amp; Data</h4><div class="skill-tags"><span class="chip">Node.js</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">PostGIS</span><span class="chip">Redis</span><span class="chip">Knex.js</span><span class="chip">WebSockets</span></div></div>
-        <div class="skill-group"><h4>Desktop &amp; AI</h4><div class="skill-tags"><span class="chip">Tauri 2</span><span class="chip">Bun</span><span class="chip">MediaPipe</span><span class="chip">Anthropic API</span><span class="chip">Gemini API</span><span class="chip">Ollama</span></div></div>
-      </div>
-    </div>
-
-    <div class="edu-grid reveal">
-      <div class="edu-card">
-        <div class="ic">🎓</div>
-        <div class="meta">Class of 2027 · Washington</div>
-        <h4>High School Junior</h4>
-        <p>Pursuing my diploma while shipping software — 3.8 GPA. Everything I build is self-taught through hands-on projects.</p>
-      </div>
-      <div class="edu-card">
-        <div class="ic">🏛️</div>
-        <div class="meta">Dual Enrollment</div>
-        <h4>Bellevue College</h4>
-        <p>Taking college courses alongside high school.</p>
-        <div class="tags"><span class="chip">Computer Science</span><span class="chip">Mathematics</span><span class="chip">Engineering</span></div>
-      </div>
+      <dl>
+        <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, Rust, C++, HTML and CSS</dd></div>
+        <div><dt>Apps and sites</dt><dd>React, React Native, Node.js, FastAPI, Tauri</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, PostGIS, Redis</dd></div>
+        <div><dt>AI</dt><dd>Claude Agent SDK, Anthropic API, MCP</dd></div>
+      </dl>
     </div>
   </div>
 </section>
+</main>
 
-<!-- CONTACT -->
 <section id="contact">
-  <div class="wrap reveal">
-    <div class="cta-box">
-      <div class="blob b1" style="opacity:.25;top:-30%;left:10%;width:300px;height:300px"></div>
-      <h2>Got an idea?<br />Let's build it.</h2>
-      <p>Whether it's a project, an opportunity, or just a conversation — I'd love to hear from you.</p>
-      <div class="contact-links">
-        <a href="https://github.com/dylmlank" target="_blank" rel="noopener" class="btn btn-primary">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.5 2.87 8.32 6.84 9.67.5.09.68-.22.68-.48v-1.7c-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.49-1.11-1.49-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.58.69.48A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/dylan-lankford-411398332/" target="_blank" rel="noopener" class="btn btn-ghost">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17V10.4H6.16V17h2.18zM7.25 9.4a1.27 1.27 0 1 0 0-2.53 1.27 1.27 0 0 0 0 2.53zM18 17v-3.62c0-1.93-1.03-2.83-2.41-2.83-1.11 0-1.61.61-1.89 1.04V10.4h-2.18V17h2.18v-3.68c0-.19.01-.39.07-.53.16-.39.51-.79 1.11-.79.78 0 1.1.59 1.1 1.46V17H18z"/></svg>
-          LinkedIn
-        </a>
-        <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
-          Resume
-        </a>
-      </div>
+  <div class="wrap">
+    <h2>Have a job or a project in mind?</h2>
+    <p>Message me on LinkedIn, or look through my public code on GitHub.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.linkedin.com/in/dylan-lankford-411398332/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/dylmlank" target="_blank" rel="noopener">View GitHub</a>
     </div>
   </div>
 </section>
-
-<footer>
-  <div class="foot-inner">
-    <span>© 2026 Dylan Lankford · Built from scratch with HTML, CSS &amp; JS.</span>
-    <div style="display:flex;gap:20px">
-      <a href="https://github.com/dylmlank" target="_blank" rel="noopener">GitHub</a>
-      <a href="#featured">Featured</a>
-      <a href="#work">Projects</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </div>
-</footer>
+<footer><div class="wrap">© 2026 Dylan Lankford</div></footer>
 
 <script>
   const projects = [
-    { icon:"💪", name:"Lens v2", cat:"Desktop · AI Assistant", status:"complete", tags:["Tauri 2","Rust","Bun","TypeScript","Vite"], groups:["desktop","ai"], star:true,
-      desc:"Native desktop AI chatbot with 30+ tools, persistent memory, voice I/O, and screen capture — smart routing between local Ollama and cloud providers with automatic fallback." },
-    { icon:"👁️", name:"Digits", cat:"Computer Vision", status:"complete", tags:["Python","MediaPipe","Pygame","D-Bus"], groups:["ai","desktop"],
-      desc:"Real-time hand tracking with a webcam — pinch to grab, drag to move, and control your desktop cursor with gestures. Built for Linux/Wayland." },
-    { icon:"📊", name:"FitMap", cat:"Web · Fitness App", status:"live", tags:["React","TypeScript","Tailwind","Vite"], groups:["web"],
-      desc:"Fitness app with an interactive SVG muscle diagram, 85+ exercise library, 17 workout programs, smart suggestions, and heat-map session logging." },
-    { icon:"🧮", name:"MathForge", cat:"Web · AI Tutor", status:"live", tags:["JavaScript","Gemini API","KaTeX","Desmos"], groups:["web","ai"], star:true,
-      desc:"AI math tutor with step-by-step solutions, KaTeX-rendered equations, Desmos graphs, follow-up questions, and a practice mode." },
-    { icon:"🌐", name:"Void", cat:"Desktop · Browser", status:"dev", tags:["Tauri 2","Rust","Bun","TypeScript"], groups:["desktop"],
-      desc:"Privacy-first, AI-enhanced web browser with built-in ad/tracker blocking, an AI sidebar for page analysis, and a minimal tab interface." },
-    { icon:"🎬", name:"AutoClip", cat:"Desktop · Creator Tool", status:"complete", tags:["Tauri 2","Rust","Anthropic API","FFmpeg"], groups:["desktop","ai"], star:true,
-      desc:"AI clipping tool for streamers — clip VODs, capture live moments, batch process, and upload directly to YouTube and TikTok." },
-    { icon:"🛒", name:"ShopAgent", cat:"AI Agent", status:"complete", tags:["Bun","TypeScript","Anthropic API"], groups:["ai"],
-      desc:"AI agent that breaks hardware and electronics projects into parts lists, searches real prices across suppliers, and generates build instructions." },
-    { icon:"💼", name:"Business Lead Finder", cat:"AI · Lead Gen", status:"complete", tags:["Python","FastAPI","BeautifulSoup","React"], groups:["ai","web"],
-      desc:"Scrapes YellowPages, Yelp, and Google Maps for local businesses needing web/AI work — opportunity scoring, email enrichment, domain checks, and CSV export." },
-    { icon:"🎛️", name:"ProducerKit", cat:"Desktop · Music AI", status:"dev", tags:["Python","PyQt6","MediaPipe","librosa"], groups:["desktop","ai"],
-      desc:"AI FL Studio companion for voice-controlled MIDI creation, chord recommendations by genre and mood, and real-time mixer control." },
-    { icon:"📡", name:"WiFi Vision", cat:"Research · Sensing", status:"complete", tags:["Python","FastAPI","Three.js","CSI Tools"], groups:["ai"], star:true,
-      desc:"Through-wall 3D room mapping and human tracking from WiFi signal disturbances — multi-router triangulation and person ID by gait and respiratory signatures." },
-    { icon:"⌨️", name:"AI Terminal", cat:"Desktop · Dev Tool", status:"complete", tags:["Tauri 2","Rust","xterm.js","TypeScript"], groups:["desktop","ai"],
-      desc:"Customizable terminal with AI-powered code review, command suggestions, and auto-fix. Multiple themes plus Ollama, OpenAI, and Anthropic support." },
-    { icon:"🚗", name:"V&M Motor Care", cat:"Web · Client Work", status:"live", tags:["HTML","CSS","JavaScript","Responsive"], groups:["web"],
-      desc:"Professional auto-detailing website built for a local WA business — service listings, transparent pricing, a before/after gallery, and real reviews." },
+    { name:"Nebula", url:"https://github.com/dylmlank/nebula", desc:"A desktop AI agent with 30+ tools and long-term memory that can write new tools for itself.", tech:"Rust, Tauri, TypeScript", status:"built" },
+    { name:"Business Lead Finder", desc:"Finds local businesses that could use a website and ranks them by fit.", tech:"Python, FastAPI, React", status:"built" },
+    { name:"VoxMIDI", url:"https://github.com/dylmlank/voxmidi", desc:"Sing or hum and get MIDI notes in real time, as a VST3 plugin or a standalone app.", tech:"C++, JUCE", status:"built" },
+    { name:"Disconnect", url:"https://github.com/dylmlank/disconnect", desc:"A mobile app and server for meeting up in person, with live group chat and nearby events, designed to be used as little as possible.", tech:"React Native, Node.js, PostGIS", status:"paused" },
   ];
+  const statusLabel = { built:"Built", progress:"In progress", paused:"Paused" };
+  document.getElementById("projects").innerHTML = projects.map(p => `
+    <tr>
+      <td>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener"><b>${p.name}</b></a>` : `<b>${p.name}</b>`}</td>
+      <td>${p.desc}</td>
+      <td class="built-with">${p.tech}</td>
+      <td><span class="status ${p.status}">${statusLabel[p.status]}</span></td>
+    </tr>`).join("");
 
-  const statusLabel = { live:"Live", complete:"Complete", dev:"In Dev" };
-  const grid = document.getElementById("grid");
-  grid.innerHTML = projects.map(p => `
-    <article class="card reveal" data-groups="${p.groups.join(' ')}">
-      ${p.star ? '<span class="badge-star">★ well-built</span>' : ''}
-      <div class="card-top">
-        <div class="card-icon">${p.icon}</div>
-        <span class="status ${p.status}">${statusLabel[p.status]}</span>
-      </div>
-      <div class="card-cat">${p.cat}</div>
-      <h3>${p.name}</h3>
-      <p>${p.desc}</p>
-      <div class="stack">${p.tags.map(t=>`<span class="chip">${t}</span>`).join('')}</div>
-    </article>`).join('');
+  // Clip 5 of the Hum to Track test set: "a dark, low phrase" at 72 BPM. [MIDI note, beats]
+  const melody = [[48,1],[51,1],[53,1],[55,1],[53,1],[51,1],[48,1],[43,2]];
+  const BPM = 72, W = 1200, H = 400, LOW = 41, HIGH = 57;
+  const beats = melody.reduce((sum, n) => sum + n[1], 0);
+  const LEAD = 0.5, TOTAL = beats + LEAD * 2;
+  const x = b => (b + LEAD) / TOTAL * W;
+  const rowH = H / (HIGH - LOW + 1);
+  const y = midi => (HIGH - midi) * rowH;
+  const svg = document.getElementById("rollsvg");
+  let art = "";
+  for (let m = LOW; m <= HIGH; m++) {
+    if ([1, 3, 6, 8, 10].includes(m % 12)) art += `<rect class="blackkey" x="0" y="${y(m)}" width="${W}" height="${rowH}"/>`;
+    art += `<line class="gridline" x1="0" x2="${W}" y1="${y(m)}" y2="${y(m)}"/>`;
+  }
+  for (let b = 0; b <= beats; b++) art += `<line class="beatline" x1="${x(b)}" x2="${x(b)}" y1="0" y2="${H}"/>`;
+  let at = 0;
+  const spans = melody.map(([midi, len]) => { const s = { midi, len, start: at }; at += len; return s; });
+  const DRAW = 2.6, DELAY = 0.25;
+  spans.forEach(s => {
+    art += `<rect class="notebar" style="--at:${(DELAY + (s.start + s.len * .5 + LEAD) / TOTAL * DRAW).toFixed(2)}s" x="${x(s.start) + 2}" y="${y(s.midi) + 1}" width="${x(s.start + s.len) - x(s.start) - 4}" height="${rowH - 2}" rx="2"/>`;
+  });
+  // Fixed wobble values, so the hum line draws the same way every time.
+  const wobble = b => 0.42 * Math.sin(b * 11.3) + 0.26 * Math.sin(b * 23.7 + 1.2) + 0.14 * Math.sin(b * 47.1);
+  const centerY = midi => y(midi) + rowH / 2;
+  const pitchAt = b => {
+    let i = spans.findIndex(s => b < s.start + s.len);
+    if (i < 0) i = spans.length - 1;
+    const s = spans[i], into = b - s.start, prev = spans[i - 1] || s;
+    const slide = Math.min(1, into / .22);
+    const eased = slide * slide * (3 - 2 * slide);
+    return prev.midi + (s.midi - prev.midi) * eased + wobble(b) * .75 - (into < .1 ? .5 : 0);
+  };
+  const points = [];
+  for (let b = 0.04; b <= beats - 0.05; b += 0.03) {
+    const px = x(b), py = centerY(pitchAt(b));
+    points.push(`${px.toFixed(1)},${py.toFixed(1)}`);
+  }
+  art += `<polyline class="humline" points="${points.join(" ")}"/>`;
+  art += `<line class="playhead" id="playhead" x1="0" x2="0" y1="0" y2="${H}"/>`;
+  svg.innerHTML = art;
 
-  const filters = document.querySelectorAll(".filter");
-  filters.forEach(btn => btn.addEventListener("click", () => {
-    filters.forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    const f = btn.dataset.f;
-    document.querySelectorAll(".card").forEach(card => {
-      const show = f === "all" || card.dataset.groups.split(" ").includes(f);
-      card.classList.toggle("hidden", !show);
+  // Plays the same notes as the drawing when someone asks for it.
+  const playBtn = document.getElementById("play");
+  const playhead = document.getElementById("playhead");
+  let ctx = null, stopAt = 0, frame = 0, startedAt = 0, gainNodes = [];
+  const secs = 60 / BPM;
+  const resetPlay = () => {
+    cancelAnimationFrame(frame);
+    playhead.style.opacity = 0;
+    playBtn.textContent = "Play the notes";
+    playBtn.setAttribute("aria-pressed", "false");
+    stopAt = 0;
+  };
+  const tick = () => {
+    const t = ctx.currentTime - startedAt;
+    if (t >= beats * secs) { resetPlay(); return; }
+    const px = x(t / secs);
+    playhead.setAttribute("x1", px);
+    playhead.setAttribute("x2", px);
+    frame = requestAnimationFrame(tick);
+  };
+  playBtn.addEventListener("click", () => {
+    if (stopAt) {
+      gainNodes.forEach(g => { g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, .02); });
+      resetPlay();
+      return;
+    }
+    ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    ctx.resume();
+    startedAt = ctx.currentTime + .05;
+    gainNodes = spans.map(s => {
+      const osc = ctx.createOscillator(), gain = ctx.createGain();
+      const from = startedAt + s.start * secs, to = from + s.len * secs;
+      osc.type = "triangle";
+      osc.frequency.value = 440 * Math.pow(2, (s.midi + 12 - 69) / 12);
+      gain.gain.setValueAtTime(0, from);
+      gain.gain.linearRampToValueAtTime(.22, from + .02);
+      gain.gain.setValueAtTime(.22, to - .06);
+      gain.gain.linearRampToValueAtTime(0, to - .01);
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(from);
+      osc.stop(to);
+      return gain;
     });
-  }));
-
-  const nav = document.getElementById("nav");
-  addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 30));
-
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-
-  document.querySelectorAll(".feature-card").forEach(card => {
-    card.addEventListener("mousemove", e => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty("--mx", (e.clientX - r.left) + "px");
-      card.style.setProperty("--my", (e.clientY - r.top) + "px");
-    });
+    stopAt = startedAt + beats * secs;
+    playhead.style.opacity = 1;
+    playBtn.textContent = "Stop";
+    playBtn.setAttribute("aria-pressed", "true");
+    frame = requestAnimationFrame(tick);
   });
 </script>
 </body>
