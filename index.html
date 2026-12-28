@@ -179,7 +179,7 @@
 <section id="work">
   <div class="wrap">
     <h2>My work</h2>
-    <p class="lead">Each status below matches the project's actual state as of November 2026. Where a project's code is public, there's a link so you can read it.</p>
+    <p class="lead">Each status below matches the project's actual state as of December 2026. Where a project's code is public, there's a link so you can read it.</p>
 
     <article class="story">
       <div class="story-head">
@@ -190,7 +190,7 @@
       <div class="story-body">
         <p>Hum a melody and get a multi-part beat in FL Studio, with a measured score for how accurate the notes are. That score is the point: plenty of tools turn a voice into notes, but few show how often they get it right.</p>
         <ul>
-          <li>Built the tools for the first of seven milestones: a recorder, a scoring system and 44 passing automated tests, run on generated audio so far.</li>
+          <li>Built the tools for the first of seven milestones: a recorder, a scoring system and 83 passing automated tests, run on generated audio so far.</li>
           <li>Designed a 30-clip test set. For 24 clips, I hum back a melody the program plays, so the correct notes are already known.</li>
           <li>Every third clip stays hidden until the engine is done, so the final score can't be tuned to the test.</li>
         </ul>
@@ -252,7 +252,7 @@
           <li><b>Read the market.</b> It checks the S&amp;P 500 to tell whether the market is rising, falling or flat, then scores each stock on 30 signals.</li>
           <li><b>Vote in a council.</b> Specialist agents for momentum, risk, news, company fundamentals, taxes and past patterns each cast a vote. Agents with better track records count for more.</li>
           <li><b>Run safety checks.</b> A validator can reject the trade if the price looks stretched, too much money is in one sector, or too few shares are trading.</li>
-          <li><b>Get a final AI review.</b> Only trades that survive the first three steps reach an AI model, which can veto them.</li>
+          <li><b>Get a final AI review.</b> Only trades that survive the first three steps reach an AI model, which reviews them and can be switched on to veto them.</li>
           <li><b>Place the trade with its exits set.</b> It sizes the trade to its risk and places the stop-loss and profit target with the broker, so they hold even if the bot goes offline.</li>
           <li><b>Learn from the result.</b> Each closed trade is graded against what each agent voted, which updates its track record and feeds back into step 2.</li>
         </ol>
@@ -326,7 +326,7 @@
 <script>
   const projects = [
     { name:"Nebula", url:"https://github.com/dylmlank/nebula", desc:"A desktop AI agent with 30+ tools and long-term memory that can write new tools for itself.", tech:"Rust, Tauri, TypeScript", status:"built" },
-    { name:"Business Lead Finder", desc:"Finds local businesses that could use a website and ranks them by fit.", tech:"Python, FastAPI, React", status:"built" },
+    { name:"Business Lead Finder", desc:"Finds local businesses that could use a website and ranks them by fit.", tech:"Python, FastAPI, JavaScript", status:"built" },
     { name:"VoxMIDI", url:"https://github.com/dylmlank/voxmidi", desc:"Sing or hum and get MIDI notes in real time, as a VST3 plugin or a standalone app.", tech:"C++, JUCE", status:"built" },
     { name:"Disconnect", url:"https://github.com/dylmlank/disconnect", desc:"A mobile app and server for meeting up in person, with live group chat and nearby events, designed to be used as little as possible.", tech:"React Native, Node.js, PostGIS", status:"paused" },
   ];
